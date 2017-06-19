@@ -1,0 +1,36 @@
+## General
+* Settings file: currency issue
+* set round time to **4 min** instead of 20 sec
+* switch mode earnings are displayed with one decimal place BUT rounded. (e.g. you spent 17sec in the switch mode ...earns you 2.0 Tokens)  -> **remove rounding**!
+* There is no Next Button in Feedback Round 3 onwards (a and b). Put the button back there.
+
+## Part 1
+* delete "s" in the sentence "... in the following task**s** that lasts..."
+* delete "correctly"
+* Insert "**At the end of the experiment**, one Token will be converted..." 
+
+## Part 2 (1/3)
+* write "get" instead of "use"
+* write "sequences" instead of "strings"
+* change formatting of text saying "...press "Next"..."  -> replace quotes with <em>Next</em>
+
+## Final Results (Feedback Round 8)
+* Change wording of second sentence in Feedback about total experiment earnings to be consistent with the first sentence (reports total number of sequences).
+* Variables for total number of sequences solved and total time spent in switch mode not correctly specified --> no number appears in the text
+
+## Beliefs
+* write "sequences" instead of "strings"
+* change the formatting such that questions are not bold (only "advanced technology" or "basic technology" should appear bold and italic). However, we don't want to mess with the otree css file. Instead of using otree template might need to write our own raw html file.
+
+##Feedback tables in TREAT
+* Last column of table: Probabilities are displayed in as ## %. Change displaying to include one decimal place, i.e. ##.# %
+
+## Questionnaire
+* Replace "skill" with the word "effort"!
+
+## Thank You
+* Insert € sign
+* Check whether it is computed correctly! - There was an issue when we tested CONT. At PC06 it subtracted Tokens earned from switch mode from Tokens earned by solving sequences. i.e. 27 / 3 / Final payment 2.4 €
+
+
+
