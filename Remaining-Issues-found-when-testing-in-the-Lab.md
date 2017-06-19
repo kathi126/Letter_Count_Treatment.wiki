@@ -1,6 +1,6 @@
 ## General
 * Settings file: currency issue
-* set round time to **4 min** instead of 20 sec
+* **set round time to **4 min** instead of 20 sec**
 * switch mode earnings are displayed with one decimal place BUT rounded. (e.g. you spent 17sec in the switch mode ...earns you 2.0 Tokens)  -> **remove rounding**!
 * There is no Next Button in Feedback Round 3 onwards (a and b). Put the button back there. // done. for control group in feedback 3-7, right? (probably still missing since timeout was deleted)
 
@@ -19,7 +19,7 @@
 * Variables for total number of sequences solved and total time spent in switch mode not correctly specified --> no number appears in the text
 
 ### Beliefs
-* write "sequences" instead of "strings"
+* write "sequences" instead of "strings" // done
 * change the formatting such that questions are not bold (only "advanced technology" or "basic technology" should appear bold and italic). However, we don't want to mess with the otree css file. Instead of using otree template might need to write our own raw html file.
 
 ### Feedback tables in TREAT
