@@ -32,5 +32,8 @@
 * Insert € sign
 * Check whether it is computed correctly! - There was an issue when we tested CONT. At PC06 it subtracted Tokens earned from switch mode from Tokens earned by solving sequences. i.e. 27 / 3 / Final payment 2.4 €
 
+### Optional
+* On the switch mode page, we could remind them of what they are earning in switch mode. i.e. Write "You are now in the switch mode earning 1 Token per 10 seconds. You will also receive corresponding fractions of Tokens for each second spent in the switch mode."   instead of only writing "You are now in the switch mode."
+
 
 
