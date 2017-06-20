@@ -20,7 +20,7 @@
 
 ### Beliefs
 * write "sequences" instead of "strings" // done
-* change the formatting such that questions are not bold (only "advanced technology" or "basic technology" should appear bold and italic). However, we don't want to mess with the otree css file. Instead of using otree template might need to write our own raw html file.
+* change the formatting such that questions are not bold (only "advanced technology" or "basic technology" should appear bold and italic). However, we don't want to mess with the otree css file. Instead of using otree template might need to write our own raw html file. // done. after two hours...^^
 
 ### Feedback tables in TREAT
 * Last column of table: Probabilities are displayed in as ## %. Change displaying to include one decimal place, i.e. ##.# % // done
