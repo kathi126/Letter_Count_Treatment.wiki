@@ -25,9 +25,6 @@
 ### Feedback tables in TREAT
 * Last column of table: Probabilities are displayed in as ## %. Change displaying to include one decimal place, i.e. ##.# % // done
 
-### Questionnaire
-* Replace "skill" with the word "effort"! // done. Only changed the text but not the name of variable, though
-
 ### Thank You
 * Insert € sign // done
 * Check whether it is computed correctly! - There was an issue when we tested CONT. At PC06 it subtracted Tokens earned from switch mode from Tokens earned by solving sequences. i.e. 27 / 3 / Final payment 2.4 € (should be 3.0 €) // done. the output from the last round wasn't taken into account as I mistakenly set set_ouput before set_output8, I hope it works the way I put it now, I haven't tested it again.
